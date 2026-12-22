@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract Android project ZIP
         run: |
-          unzip -q HandControl-V2.zip -d unpacked
+          unzip -q HandControl-V2-1.zip -d unpacked
 
           if [ -f unpacked/HandControl-V2/settings.gradle.kts ]; then
             echo "PROJECT_DIR=unpacked/HandControl-V2" >> "$GITHUB_ENV"
